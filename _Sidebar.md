@@ -1,3 +1,3 @@
-### Test
-- Test1
-- Test2
+### Introduction
+- What is MijickPopups?
+- Getting Started
