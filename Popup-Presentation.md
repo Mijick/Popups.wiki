@@ -42,6 +42,13 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     extension PopupManagerID {
         static let custom1: Self = .init(rawValue: "custom1")
     }
+
+    class SettingsViewModel: ObservableObject {
+        func saveSettings() {
+            (...)
+            BottomCustomPopup().present(popupManagerID: .custom1)
+        }
+    }
     ```
 4. **(Optional)** Set custom ID
 5. **(Optional)** Env Object
