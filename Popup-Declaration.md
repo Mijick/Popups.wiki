@@ -91,6 +91,7 @@ func onDismiss()
 
 
 4. **(Optional)** Implement ``onDismiss()`` method
+    - Declare a custom action when popup is dismissed.<br><br>
 
 5. **(Optional)** Implement ``onFocus()`` method
 
