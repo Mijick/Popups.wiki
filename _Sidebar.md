@@ -10,7 +10,7 @@
 
 ***
 
-### Information
+### About
 - [License](License)
 - [Migration Guides](Migration-Guides)
 
