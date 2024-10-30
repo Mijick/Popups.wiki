@@ -13,6 +13,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     - Assigns a custom identifier to a popup, allowing for more precise control over individual popups, especially useful if you need to manage multiple popups of the same type.
 - ``func setEnvironmentObject<T: ObservableObject>(_ object: T) -> some Popup``
     - Optional
+    - Supplies an observable object to a popup's view hierarchy. This allows the popup to access and observe changes in the provided object.
 - ``func dismissAfter(_ seconds: Double) -> some Popup``
     - Optional
 
