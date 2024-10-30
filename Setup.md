@@ -4,8 +4,8 @@
 This page presents various options for incorporating `MijickPopups` into your application. We begin by outlining the limitations of each method, helping you select the approach that best suits your requirements. While the code examples are based on iOS, they should also be compatible with other platforms such as macOS or tvOS.
 
 ### Option 1: RegisterPopups
-> [!Warning]
-> The method below does not work with Apple Sheets
+> [!Important]
+> This method **DOES NOT** work with native SwiftUI elements like sheets, alerts or popovers; popups will be "covered" by them.
 
 Within the `@main` structure of your app, call the `registerPopups()` method.<br>
 It takes an optional argument, configBuilder, which can be used to configure some modifiers for all popups in the application.
