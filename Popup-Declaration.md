@@ -30,3 +30,19 @@ The protocol Popup and its extensions define several functions:
        ...
    }
    ```
+2. Declare the body Variable
+   - Define the design of your popup inside the body variable.
+   ``` swift
+   struct BottomCustomPopup: BottomPopup {    
+    var body: some View {
+        HStack(spacing: 0) {
+            Text("Hello World")
+            Spacer()
+            Button(action: dismiss) { Text("Dismiss") } 
+        }
+        .padding(.vertical, 20)
+        .padding(.leading, 24)
+        .padding(.trailing, 16)
+    }
+   }
+   ```
