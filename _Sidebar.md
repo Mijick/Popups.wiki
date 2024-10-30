@@ -1,6 +1,6 @@
 ### Introduction
 - [What is MijickPopups](MijickPopups)
-- [How it Works](HowitWorks)
+- [How it Works](How-it-Works)
 - [Examples](Examples)
 
 ***
