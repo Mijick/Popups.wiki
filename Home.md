@@ -3,12 +3,12 @@
 > #### Nauka nie zajmuje się takimi własnościami bytu, do których należy śmieszność. Nauka objaśnia świat, ale pogodzić się z nim może jedynie sztuka.
 
 ## Getting Started
-1. Requirements
-2. Installation
-3. Setup
-4. Popup Declaration
-5. Popup Presentation
-6. Popup Customization
+1. [Requirements](Requirements)
+2. [Installation](Installation)
+3. [Setup](Setup)
+4. [Popup Declaration](Popup-Declaration)
+5. [Popup Presentation](Popup-Presentation)
+6. [Popup Customization](Popup-Customization)
 
 ## Communication
 > [!Important]
