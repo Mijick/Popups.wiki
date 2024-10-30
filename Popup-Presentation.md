@@ -34,11 +34,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     @main struct MyApp: App {
         var body: some Scene {
             WindowGroup {
-                ContentView()
-                    .registerPopups(id: .custom1) { config in
-                        config
-                            .vertical { $0.enableDragGesture(true).tapOutsideToDismissPopup(true) }
-                    }
+                ContentView().registerPopups(id: .custom1)
             }
         }
     }
