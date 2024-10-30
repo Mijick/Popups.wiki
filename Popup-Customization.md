@@ -2,6 +2,11 @@
 
 ## Popup Customization
 
+### Description
+
+### Available Methods
+
+### Usage
 
 ### See also
 - [Setup](Setup)
