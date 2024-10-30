@@ -29,8 +29,13 @@ This page presents various options for incorporating `MijickPopups` into your ap
 
 #### Description
 Inside the `@main` structure of your app, call the `registerPopups()` method. It takes two optional arguments:
-- id
-- configBuilder
+- **id** - It is possible to register multiple managers (for different windows); especially useful in a macOS or iPad implementation.
+- **configBuilder** - Default configuration for all popups.
+
+
+
+
+
 
 
 ### Option 2: SceneDelegate
