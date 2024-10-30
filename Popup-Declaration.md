@@ -94,6 +94,7 @@ func onDismiss()
     - Declare a custom action when popup is dismissed.<br><br>
 
 5. **(Optional)** Implement ``onFocus()`` method
+    - Declare a custom action that is triggered every time the popup is at the top of the stack.<br><br>
 
 
 ### See also
