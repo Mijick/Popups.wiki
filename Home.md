@@ -11,3 +11,4 @@
 ## Migration Guide
 
 ## Changelog
+- [2.x.x -> 3.0.0](https://github.com/Mijick/Popups/releases/tag/3.0.0)
