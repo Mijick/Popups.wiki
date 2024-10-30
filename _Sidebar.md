@@ -6,6 +6,7 @@
 ***
 
 ### Getting Started
+- Requirements
 - Importing (Cocoapods / SPM)
 - Setup
 - Create Popup
