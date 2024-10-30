@@ -21,4 +21,4 @@
 ### Say Us Hello
 - [Discord](https://discord.com/invite/dT5V7nm5SC)
 - [Linkedin]()
-- [Medium]()
+- [Medium](https://medium.com/@mijick)
