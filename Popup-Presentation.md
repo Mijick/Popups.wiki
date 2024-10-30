@@ -20,7 +20,15 @@ Presenting a popup is as simple as using the `.present()` method with your defin
 
 ### Step-by-Step Guide
 1. Declare a popup. See [Popup Declaration](Popup-Declaration) page for the reference
-2. 
+2. Call the `present()` method on an instance of your custom popup view to display it
+    ``` swift
+    class SettingsViewModel: ObservableObject {
+        func saveSettings() {
+            (...)
+            BottomCustomPopup().present()
+        }
+    }
+    ```
 
 ### See also
 - [Setup](Setup)
