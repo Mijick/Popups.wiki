@@ -14,6 +14,7 @@
 > [!Important]
 > The quickest way to contact us is to send a message on [Discord](https://discord.com/invite/dT5V7nm5SC).
 - Submit an [issue](https://github.com/Mijick/Popups/issues/new/choose) if you found a bug or have a feature request.
+- If you would like to contribute, please refer to the [contribution guidelines (https://github.com/Mijick/Popups/blob/main/.github/CONTRIBUTING.md).
 - For the latest news about the library visit our [Discord Channel](https://discord.com/invite/dT5V7nm5SC) or [Linkedin Page](https://www.linkedin.com/company/mijick). 
 
 ## Migration Guide
