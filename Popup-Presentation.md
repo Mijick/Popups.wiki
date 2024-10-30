@@ -16,6 +16,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     - Supplies an observable object to a popup's view hierarchy. This allows the popup to access and observe changes in the provided object.
 - ``func dismissAfter(_ seconds: Double) -> some Popup``
     - Optional
+    - Automatically dismisses the popup after a specified period of time.
 
 ### Step-by-Step Guide
 
