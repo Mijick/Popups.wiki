@@ -3,7 +3,7 @@
 ## Migration Guides
 
 ### 2.x.x -> 3.0.0
-- **General**: We changed the library name from MijickPopupView to MijickPopups
+- **Package Name**: We changed the library name from MijickPopupView to MijickPopups
 - **Setup**: Method implementPopupView() has been renamed to registerPopups()
 - **Popup**: createContent() -> some View method has been deleted. Please declare the popup content with body: some View instead
 - **Popup**: The parameter of the method configurePopup() has been renamed from popup to config
