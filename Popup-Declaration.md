@@ -88,10 +88,31 @@ func onDismiss()
         }
     }
     ```
-
-
 4. **(Optional)** Implement ``onDismiss()`` method
     - Declare a custom action when popup is dismissed.<br><br>
+    ``` swift
+    struct BottomCustomPopup: BottomPopup {    
+        var body: some View {
+            HStack(spacing: 0) {
+                Text("Hello World")
+                Spacer()
+                Button(action: { dismissLastPopup() }) { Text("Dismiss") }
+            }
+            .padding(.vertical, 20)
+            .padding(.leading, 24)
+            .padding(.trailing, 16)
+        }
+        func configurePopup(config: BottomPopupConfig) -> BottomPopupConfig {
+            config
+                .horizontalPadding(20)
+                .bottomPadding(42)
+                .cornerRadius(16)
+        }
+        func onDismiss() {
+            print("Popup dismissed")
+        }
+    }
+    ```
 
 5. **(Optional)** Implement ``onFocus()`` method
     - Declare a custom action that is triggered every time the popup is at the top of the stack.<br><br>
