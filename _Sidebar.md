@@ -11,7 +11,14 @@
 - Create Popup
 - Interaction with Popups
 - Customization
-- Migration Guide
+
+***
+
+### Documentation
+- License
+- Migration Guides
+
+***
 
 ### Problems with MijickPopups
 - How to Report Issues
