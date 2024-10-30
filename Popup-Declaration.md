@@ -80,13 +80,13 @@ func onDismiss()
             .padding(.leading, 24)
             .padding(.trailing, 16)
         }
-    func configurePopup(config: BottomPopupConfig) -> BottomPopupConfig {
-        config
-            .horizontalPadding(20)
-            .bottomPadding(42)
-            .cornerRadius(16)
+        func configurePopup(config: BottomPopupConfig) -> BottomPopupConfig {
+            config
+                .horizontalPadding(20)
+                .bottomPadding(42)
+                .cornerRadius(16)
+        }
     }
-}
     ```
 
 
