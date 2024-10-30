@@ -1,5 +1,5 @@
 ### Introduction
-- [What is MijickPopups](Home)
+- [What is MijickPopups](MijickPopups)
 - How it Works
 - Examples
 
