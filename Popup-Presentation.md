@@ -29,7 +29,10 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-3. **(Optional)** Custom popupManagerID
+3. **(Optional)** The `present()` method can also be called with a custom `popupManagerID`. To do so, first register the popupManagerID during the setup and then call the `present()` method with the registered ID<br><br>
+    ``` swift
+
+    ```
 4. **(Optional)** Set custom ID
 5. **(Optional)** Env Object
 6. **(Optional)** Dismiss After
