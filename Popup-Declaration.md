@@ -1,29 +1,9 @@
 > Na wszystko, co się zdarzy, masz gotowy, przywieziony z Ziemi schemat. Jeżeli jakiś szczegół nie pasuje, to go po prostu odrzucasz.
 
 ## Popup Declaration
-The framework provides the ability to present the popup in one of three predefined areas - `Top`, `Centre` or `Bottom`.<br>
-The presentation area must be declared during the popup declaration, by conforming to one of the selected protocols:
+The framework provides the ability to present a view as a popup in one of three predefined areas - `Top`, `Centre` or `Bottom`.<br>
+The presentation area must be chosen during the popup declaration, by conforming to one of the selected protocols:
 
 - `TopPopup` - presents popup view from the top
 - `CentrePopup` - presents popup view from the center
 - `BottomPopup` - presents popup view from the bottom
-
-
-### Example
-To make the description a bit clearer, let's do a little exercise where we declare our first popup that will appear from the bottom of the device's screen.
-
-#### Declaring popup structure
-``` swift
-struct BottomCustomPopup: BottomPopup {
-    var body: some View {
-        Text("This is my first popup!")
-    }
-}
-```
-And that's it! We have just defined the structure of the popup that can be displayed from anywhere in the code. It's as simple as that.
-
-#### Next steps
-I suggest you to follow the tutorial by opening pages on which I show you how to:
-- Present your popup
-- Dismiss your popup
-- Customize your popup
