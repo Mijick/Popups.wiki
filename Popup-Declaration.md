@@ -94,7 +94,7 @@ struct BottomCustomPopup: BottomPopup {
 
 
 ### See also
-1. [Setup](Setup)
-2. [Popup Presentation](Popup-Presentation)
-3. [Popup Dismissal](Popup-Dismissal)
-4. [Popup Configuration](Popup-Configuration)
+- [Setup](Setup)
+- [Popup Presentation](Popup-Presentation)
+- [Popup Dismissal](Popup-Dismissal)
+- [Popup Configuration](Popup-Configuration)
