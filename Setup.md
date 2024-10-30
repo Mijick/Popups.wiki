@@ -10,8 +10,6 @@ The setup can be set:
 Within the @main structure, call the `registerPopups()` method.<br>
 It takes an optional argument, configBuilder, which can be used to configure some modifiers for all popups in the application.
 ``` swift
-import MijickPopups
-
 @main struct App_Main: App {
    var body: some Scene { WindowGroup {
        ContentView()
