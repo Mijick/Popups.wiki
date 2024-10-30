@@ -1,2 +1,1 @@
-MijickPopups works under Apache License 2.0. <br>
-See the details [here](https://github.com/Mijick/Popups/blob/main/LICENSE)
+**MijickPopups** works under the [Apache 2.0 License](https://github.com/Mijick/Popups/blob/main/LICENSE).
