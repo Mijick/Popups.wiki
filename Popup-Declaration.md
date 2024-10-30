@@ -20,7 +20,7 @@ struct BottomCustomPopup: BottomPopup {
     }
 }
 ```
-And yes, believe me or not, but that's all! We just defined a popup that can be presented from any place in your code. As simple as that.
+And that's it! We have just defined the structure of the popup that can be displayed from anywhere in the code. It's as simple as that.
 
 #### Next steps
 I suggest you to follow the tutorial by opening pages on which I show you how to:
