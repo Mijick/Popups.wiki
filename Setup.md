@@ -1,7 +1,7 @@
 > **Człowiek wyruszył na spotkanie innych światów, innych cywilizacji, nie poznawszy do końca własnych zakamarków, ślepych dróg, studni, zabarykadowanych, ciemnych drzwi.**
 
 ## Setup
-This page will describe the way of setup `MijickPopups`. The code snippet is based on iOS. However, the same code should also work for other platforms like macOS or tvOS.
+This page outlines possible ways to integrate `MijickPopups` into your application. 
 
 ### RegisterPopups
 > [!Warning]
