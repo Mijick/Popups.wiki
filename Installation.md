@@ -29,3 +29,9 @@ target 'MyApp' do
   pod 'MijickPopups', '~> 3.0.0'
 end
 ```
+
+Then, run the following command:
+
+``` bash
+$ pod install
+```
