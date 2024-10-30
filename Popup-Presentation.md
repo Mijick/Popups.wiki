@@ -6,13 +6,13 @@
 Presenting a popup is as simple as using the `.present()` method with your defined Popup structure (see [Popup Declaration](Popup-Declaration) page for the reference). Furthermore, there are several other methods available that can be used to better meet your specific requirements.
 
 ### Available Methods
-- ``test()``
+- ``func present(popupManagerID: PopupManagerID = .shared)``
     - test
-- ``test2()``
+- ``func setCustomID(_ id: String) -> some Popup``
     - test
-- ``test3()``
+- ``func setEnvironmentObject<T: ObservableObject>(_ object: T) -> some Popup``
     - test
-- ``test4()``
+- ``func dismissAfter(_ seconds: Double) -> some Popup``
     - test
 
 ### Step-by-Step Guide
