@@ -38,9 +38,7 @@ Inside the `@main` structure of your app, call the `registerPopups()` method. It
 > [!Note]
 > This method works ONLY with iOS
 
-
-
-
+#### Using `SceneDelegate`
 ``` swift
 @main struct App_Main: App {
    @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
@@ -49,7 +47,6 @@ Inside the `@main` structure of your app, call the `registerPopups()` method. It
    var body: some Scene { WindowGroup(content: ContentView.init) }
 }
 
-
 class AppDelegate: NSObject, UIApplicationDelegate {
    func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions) -> UISceneConfiguration {
        let sceneConfig = UISceneConfiguration(name: nil, sessionRole: connectingSceneSession.role)
@@ -57,7 +54,6 @@ class AppDelegate: NSObject, UIApplicationDelegate {
        return sceneConfig
    }
 }
-
 
 class CustomPopupSceneDelegate: PopupSceneDelegate {
    override init() { super.init()
@@ -75,3 +71,5 @@ class CustomPopupSceneDelegate: PopupSceneDelegate {
    }
 }
 ```
+
+#### Description
