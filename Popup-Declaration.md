@@ -11,7 +11,7 @@ The presentation area must be chosen during the popup declaration, by conforming
 - `BottomPopup` - presents popup view from the bottom
 
 ### Methods in Custom Popup Declaration
-The protocol Popup define several methods:
+The `TopPopup`, `CentrePopup` and `BottomPopup` protocols define several methods:
 
 - ``` swift
   // Defines a view to act as a popup
