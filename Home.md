@@ -9,6 +9,6 @@
 > The fastest way to reach us is to send us PM on Discord or Slack
 
 ## Migration Guide
+- [2.x.x -> 3.0.0](https://github.com/Mijick/Popups/releases/tag/3.0.0)
 
 ## Changelog
-- [2.x.x -> 3.0.0](https://github.com/Mijick/Popups/releases/tag/3.0.0)
