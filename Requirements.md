@@ -1,5 +1,3 @@
-# Requirements
-
 | **Platform** | **Minimum Supported Version** |
 |----------|----------|
 | iOS | 14.0 |
