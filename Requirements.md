@@ -1,3 +1,5 @@
+> **Automaty są doskonałe i ograniczone, ludzie zaś – niedoskonali i nieograniczeni.**
+
 | Platform | Minimum Supported Version |
 |----------|----------|
 | iOS | 14.0 |
