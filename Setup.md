@@ -74,6 +74,7 @@ class CustomPopupSceneDelegate: PopupSceneDelegate {
 
 #### Steps
 1. Declare your `CustomPopupSceneDelegate` class inheriting from `PopupSceneDelegate`.
+2. *(Optional)* Override `CustomPopupSceneDelegate` initializer and add your own popup configuration.
 
 
 1. Declare `AppDelegate` class conforming to `UIApplicationDelegate`.
