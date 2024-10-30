@@ -5,6 +5,8 @@
 ## Getting Started
 
 ## Communication
+> [!Important]
+> The fastest way to reach us is to send us PM on Discord or Slack
 
 ## Migration Guide
 
