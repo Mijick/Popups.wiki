@@ -2,6 +2,10 @@
 
 > #### Nauka nie zajmuje się takimi własnościami bytu, do których należy śmieszność. Nauka objaśnia świat, ale pogodzić się z nim może jedynie sztuka.
 
-## Table of contents
+## Table of Contents
 
 ## Communication
+
+## Migration Guide
+
+## Changelog
