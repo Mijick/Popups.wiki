@@ -76,7 +76,18 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     }
     ```
 
-6. **(Optional)** Call `dismissAfter()` method<br><br>
+6. **(Optional)** Call `dismissAfter()` method<br>
+    ``` swift
+    class SettingsViewModel: ObservableObject {
+        func saveSettings() {
+            (...)
+            BottomCustomPopup()
+                .setCustomID("customID")
+                .dismissAfter(5)
+                .present()
+        }
+    }
+    ```
 
 ### See also
 - [Setup](Setup)
