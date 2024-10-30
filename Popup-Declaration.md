@@ -21,7 +21,7 @@ var body: some View
 
 ``` swift
 // OPTIONAL
-// DESCRIPTION: Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer
+// DESCRIPTION: Configures the popup. If not called, the popup inherits the configuration defined during the setup
 
 func configurePopup(config: Config) -> Config 
 ```
