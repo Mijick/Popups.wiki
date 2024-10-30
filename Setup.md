@@ -3,7 +3,7 @@
 ## Setup
 This page outlines possible ways to integrate `MijickPopups` into your application. 
 
-### RegisterPopups
+### Option 1: RegisterPopups
 > [!Warning]
 > The method below does not work with Apple Sheets
 
@@ -29,7 +29,7 @@ It takes an optional argument, configBuilder, which can be used to configure som
 ```
 
 
-### SceneDelegate
+### Option 2: SceneDelegate
 > [!Important]
 > The method does work only with iOS
 
