@@ -4,6 +4,7 @@
 - [Setup](Setup)
 - [Popup Declaration](Popup-Declaration)
 - [Popup Presentation](Popup-Presentation)
+- [Popup Dismissal](Popup-Dismissal)
 - [Popup Customization](Popup-Customization)
 - [Examples](Examples)
 
