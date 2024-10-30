@@ -6,9 +6,9 @@
 ***
 
 ### Getting Started
-- Requirements
-- Installation
-- Setup
+- [Requirements](Requirements)
+- [Installation](Installation)
+- [Setup](Setup)
 - Create Popup
 - Interaction with Popups
 - Customization
