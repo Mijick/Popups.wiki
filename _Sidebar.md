@@ -8,8 +8,6 @@
 - [Popup Customization](Popup-Customization)
 - [Examples](Examples)
 
-***
-
 ### About
 - [Migration Guides](Migration-Guides)
 - [License](https://github.com/Mijick/Popups/blob/main/LICENSE) ↗
