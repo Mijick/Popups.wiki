@@ -19,7 +19,8 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     - Automatically dismisses the popup after a specified period of time.
 
 ### Step-by-Step Guide
-1. Declare a popup. See [Popup Declaration](Popup-Declaration) page for the reference. 
+1. Declare a popup. See [Popup Declaration](Popup-Declaration) page for the reference
+2. 
 
 ### See also
 - [Setup](Setup)
