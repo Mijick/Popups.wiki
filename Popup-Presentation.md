@@ -20,7 +20,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
 
 ### Step-by-Step Guide
 1. Declare a popup. See [Popup Declaration](Popup-Declaration) page for the reference
-2. Call the `present()` method on an instance of your custom popup view to display it<br><br>
+2. Call the `present()` method on an instance of your custom popup view to display it<br>
     ``` swift
     class SettingsViewModel: ObservableObject {
         func saveSettings() {
@@ -29,7 +29,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-3. **(Optional)** The `present()` method can also be called with a custom `popupManagerID`. To do so, first register the popupManagerID during the setup and then call the `present()` method with the registered ID<br><br>
+3. **(Optional)** The `present()` method can also be called with a custom `popupManagerID`. To do so, first register the popupManagerID during the setup and then call the `present()` method with the registered ID<br>
     ``` swift
     @main struct MyApp: App {
         var body: some Scene {
@@ -50,7 +50,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-4. **(Optional)** Call ``setCustomID()`` method <br><br>
+4. **(Optional)** Call ``setCustomID()`` method <br>
     ``` swift
     class SettingsViewModel: ObservableObject {
         func saveSettings() {
@@ -61,7 +61,20 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-5. **(Optional)** Call `setEnvironmentObject()` method<br><br>
+5. **(Optional)** Call `setEnvironmentObject()` method<br>
+    ``` swift
+    struct ContentView: View {
+        @StateObject var myObject = MyObservableObject()
+    
+        var body: some View {
+            Button("Show Popup") {
+                MyPopup()
+                    .setEnvironmentObject(myObject)
+                    .present(popupManagerID: .custom1)
+            }
+        }
+    }
+    ```
 
 6. **(Optional)** Call `dismissAfter()` method<br><br>
 
