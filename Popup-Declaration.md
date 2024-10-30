@@ -65,9 +65,8 @@ func onDismiss()
         }
     }
     ```
-3. Implement ``configurePopup(config: Config) -> Config`` method (Optional)
-
-Customize the popup appearance using configuration methods specific to the popup type.
+3. **(Optional)** Implement ``configurePopup(config: Config) -> Config`` method
+    - Customize the popup appearance using configuration methods specific to the popup type.
 struct BottomCustomPopup: BottomPopup {    
     var body: some View {
         HStack(spacing: 0) {
