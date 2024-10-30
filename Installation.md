@@ -10,7 +10,7 @@
 ![Screenshot](https://github.com/user-attachments/assets/d4c96592-eecf-4418-b5d5-4614a9f3a327)
 
 
-## Cocoapods
+### Cocoapods
 [CocoaPods](http://cocoapods.org/) is a dependency manager for Swift and Objective-C Cocoa projects. You can install it with the following command:
 
 ``` bash
