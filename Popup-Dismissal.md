@@ -2,6 +2,9 @@
 
 ## Popup Dismissal
 
+### Description
+
+### Available Methods
 
 ### See also
 - [Setup](Setup)
