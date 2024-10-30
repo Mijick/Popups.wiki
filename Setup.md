@@ -13,7 +13,7 @@ It takes an optional argument, configBuilder, which can be used to configure som
 @main struct App_Main: App {
    var body: some Scene { WindowGroup {
        ContentView()
-           .registerPopups { config in config
+           .registerPopups(id: .shared) { config in config
                .vertical { $0
                    .enableDragGesture(true)
                    .tapOutsideToDismissPopup(true)
