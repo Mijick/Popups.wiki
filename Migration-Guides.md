@@ -10,7 +10,7 @@
 - **Popup Declaration**: Methods onDismiss() and onFocus() has been moved directly to the Popup structure
 - **Popup Presentation**: The showAndStack() method was renamed to present(). The method showAndReplace() has been removed
 - **Popup Dismissal**: Method dismiss() was renamed to dismissLastPopup()
-- **Configuration**: Minor changes have been made to the naming
+- **Popup Customization**: Minor changes have been made to the naming
 
 
 ### 3.x.x -> 4.0.0
