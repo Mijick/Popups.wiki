@@ -9,3 +9,4 @@
 
 
 ### SceneDelegate
+> [!Important] The method does work only with iOS
