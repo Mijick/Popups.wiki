@@ -1,4 +1,4 @@
-> **In the midst of chaos, there is also opportunity.**
+> **Nic nie jest zbędne w zakresie tego, co konieczne.**
 
 ## Installation
 
@@ -15,3 +15,5 @@
 ```
 $ sudo gem install cocoapods
 ```
+
+Once installed, generate Pod file for your project
