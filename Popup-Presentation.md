@@ -4,6 +4,9 @@
 
 ### Description
 
+### Available Methods
+
+### Step-by-Step Guide
 
 ### See also
 - [Setup](Setup)
