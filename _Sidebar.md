@@ -1,6 +1,7 @@
 ### Introduction
 - What is MijickPopups
 - How it Works
+- Examples
 
 ***
 
@@ -11,7 +12,6 @@
 - Interaction with Popups
 - Customization
 - Migration Guide
-- Examples
 
 ### Problems with MijickPopups
 - How to Report Issues
