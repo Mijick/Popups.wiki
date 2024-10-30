@@ -13,14 +13,33 @@ The presentation area must be chosen during the popup declaration, by conforming
 ### Methods in Custom Popup Declaration
 The protocol Popup define several methods:
 
-- ``var body: some View``
-    - Defines a view to act as a popup 
-- func configurePopup(config: Config) -> Config
-   - Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer.
-- func onFocus()
-   - Triggered every time a popup is at the top of the stack.
-- func onDismiss()
-   - Triggered when a popup is dismissed.
+- ``` swift
+  var body: some View 
+  ```
+  Defines a view to act as a popup 
+
+<br>
+
+- ``` swift
+  func configurePopup(config: Config) -> Config
+  ```
+  Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer.
+
+<br>
+
+- ``` swift
+  func onFocus()
+  ```
+  Triggered every time a popup is at the top of the stack.
+
+<br>
+
+- ``` swift
+  func onDismiss()
+  ```
+  Triggered when a popup is dismissed.
+
+<br>
 
 ### Step-by-Step Guide
 1. Declare a Structure for Your Popup
