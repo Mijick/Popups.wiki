@@ -78,3 +78,4 @@ class CustomPopupSceneDelegate: PopupSceneDelegate {
 3. Declare `AppDelegate` class conforming to `UIApplicationDelegate`.
 4. Within `AppDelegate` declare `func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions)` method.
 5. Add `CustomPopupSceneDelegate` as `delegateClass` to the method from **step 4**.
+6. Inside the `@main` structure of your app, declare new variable: `UIApplicationDelegateAdaptor(AppDelegate.self)`.
