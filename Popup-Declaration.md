@@ -10,10 +10,11 @@ The presentation area must be chosen during the popup declaration, by conforming
 - `CentrePopup` - presents popup view from the center
 - `BottomPopup` - presents popup view from the bottom
 
-### Functions in Custom Popup Declaration
-The protocol Popup and its extensions define several functions:
-- var body: some View
-   - Defines a view to act as a popup 
+### Methods in Custom Popup Declaration
+The protocol Popup define several methods:
+
+- ``var body: some View``
+    - Defines a view to act as a popup 
 - func configurePopup(config: Config) -> Config
    - Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer.
 - func onFocus()
