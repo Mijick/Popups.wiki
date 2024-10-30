@@ -50,7 +50,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-4. **(Optional)** Set custom ID
+4. **(Optional)** Call ``setCustomID()`` method
 5. **(Optional)** Env Object
 6. **(Optional)** Dismiss After
 
