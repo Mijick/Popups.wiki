@@ -16,8 +16,8 @@
 ***
 
 ### Documentation
-- License
-- Migration Guides
+- [License](License)
+- [Migration Guides](Migration Guides)
 
 ***
 
