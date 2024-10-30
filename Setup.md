@@ -38,7 +38,37 @@ Inside the `@main` structure of your app, call the `registerPopups()` method. It
 > [!Note]
 > This method works ONLY with iOS
 
-#### Using `SceneDelegate`
+#### Steps
+1. Declare your `CustomPopupSceneDelegate` class inheriting from `PopupSceneDelegate`.
+``` swift
+class CustomPopupSceneDelegate: PopupSceneDelegate {}
+```
+2. **Optional** - Override `CustomPopupSceneDelegate` initializer and add your own popup configuration.
+``` swift
+class CustomPopupSceneDelegate: PopupSceneDelegate {
+   override init() { super.init()
+       configBuilder = { $0
+           .vertical { $0
+               .enableDragGesture(true)
+               .tapOutsideToDismissPopup(true)
+               .cornerRadius(32)
+           }
+           .centre { $0
+               .tapOutsideToDismissPopup(false)
+               .backgroundColor(.white)
+           }
+       }
+   }
+}
+```
+3. Declare `AppDelegate` class conforming to `NSObject` and `UIApplicationDelegate`.
+``` swift
+class AppDelegate: NSObject, UIApplicationDelegate {}
+```
+4. Within `AppDelegate` declare `func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions)` method.
+5. Add `CustomPopupSceneDelegate` as `delegateClass` to the method from **step 4**.
+6. Inside the `@main` structure of your app, declare new variable: `UIApplicationDelegateAdaptor(AppDelegate.self)`.
+7. All set!
 ``` swift
 @main struct App_Main: App {
    @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
@@ -71,34 +101,3 @@ class CustomPopupSceneDelegate: PopupSceneDelegate {
    }
 }
 ```
-
-#### Steps
-1. Declare your `CustomPopupSceneDelegate` class inheriting from `PopupSceneDelegate`.
-``` swift
-class CustomPopupSceneDelegate: PopupSceneDelegate {}
-```
-2. **Optional** - Override `CustomPopupSceneDelegate` initializer and add your own popup configuration.
-``` swift
-class CustomPopupSceneDelegate: PopupSceneDelegate {
-   override init() { super.init()
-       configBuilder = { $0
-           .vertical { $0
-               .enableDragGesture(true)
-               .tapOutsideToDismissPopup(true)
-               .cornerRadius(32)
-           }
-           .centre { $0
-               .tapOutsideToDismissPopup(false)
-               .backgroundColor(.white)
-           }
-       }
-   }
-}
-```
-3. Declare `AppDelegate` class conforming to `NSObject` and `UIApplicationDelegate`.
-``` swift
-class AppDelegate: NSObject, UIApplicationDelegate {}
-```
-4. Within `AppDelegate` declare `func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions)` method.
-5. Add `CustomPopupSceneDelegate` as `delegateClass` to the method from **step 4**.
-6. Inside the `@main` structure of your app, declare new variable: `UIApplicationDelegateAdaptor(AppDelegate.self)`.
