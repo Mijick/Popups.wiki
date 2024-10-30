@@ -10,7 +10,7 @@ The presentation area must be declared during the popup declaration, by conformi
 
 
 ### Example
-To make the description a bit clearer, let's do a little exercise where we create our first popup that will appear from the bottom of the device's screen.
+To make the description a bit clearer, let's do a little exercise where we declare our first popup that will appear from the bottom of the device's screen.
 
 #### Declaring popup structure
 ``` swift
