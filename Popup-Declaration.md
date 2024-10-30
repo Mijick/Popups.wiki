@@ -41,14 +41,14 @@ func onDismiss()
 ```
 
 ### Step-by-Step Guide
-1. Declare a Structure for Your Popup
-   - Decide where the popup will appear: top, center, or bottom.
-   - Confirm to one of the protocols: TopPopup, CentrePopup, or BottomPopup.<br><br>
-   ``` swift
-   struct BottomCustomPopup: BottomPopup {
-       ...
-   }
-   ```
+1. Declare a structure for your Popup
+    - Decide where the popup will appear: top, center, or bottom.
+    - Confirm to one of the protocols: `TopPopup`, `CentrePopup`, or `BottomPopup`.<br><br>
+    ``` swift
+    struct BottomCustomPopup: BottomPopup {
+        ...
+    }
+    ```
 2. Declare the body Variable
    - Define the design of your popup inside the body variable.
    ``` swift
