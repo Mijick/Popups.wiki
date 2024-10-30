@@ -3,6 +3,8 @@
 ## Setup
 
 ### RegisterPopups
+> [! Warning]
+> The method below does not work with Apple Sheets
 
 
 
