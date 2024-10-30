@@ -29,10 +29,10 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-3. **(Optional)**
-4. **(Optional)**
-5. **(Optional)**
-6. **(Optional)**
+3. **(Optional)** Custom popupManagerID
+4. **(Optional)** Set custom ID
+5. **(Optional)** Env Object
+6. **(Optional)** Dismiss After
 
 ### See also
 - [Setup](Setup)
