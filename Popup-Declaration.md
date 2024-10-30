@@ -90,9 +90,9 @@ func onDismiss()
     ```
 
 
-4. On Dismiss
+4. **(Optional)** Implement ``onDismiss()`` method
 
-5. On Focus
+5. **(Optional)** Implement ``onFocus()`` method
 
 
 ### See also
