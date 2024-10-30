@@ -9,7 +9,7 @@
 - [Requirements](Requirements)
 - [Installation](Installation)
 - [Setup](Setup)
-- Create Popup
+- [Popup Declaration](Popup Declaration)
 - Interaction with Popups
 - Customization
 
