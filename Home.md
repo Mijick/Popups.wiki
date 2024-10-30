@@ -12,7 +12,7 @@
 
 ## Communication
 > [!Important]
-> The fastest way to reach us is to send us PM on Discord or Slack
+> The fastest way to reach us is to send us PM on [Discord](https://discord.com/invite/dT5V7nm5SC)
 
 ## Migration Guide
 - [2.x.x -> 3.0.0](https://github.com/Mijick/Popups/releases/tag/3.0.0)
