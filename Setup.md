@@ -7,7 +7,7 @@ This page presents various options for incorporating `MijickPopups` into your ap
 > [!Note]
 > This method **DOES NOT** work with native SwiftUI elements like sheets, alerts or popovers; popups will be "covered" by them.
 
-#### Starting with `registerPopups` method
+#### Using `registerPopups` method
 ``` swift
 @main struct App_Main: App {
    var body: some Scene { WindowGroup {
