@@ -11,8 +11,8 @@
 ***
 
 ### About
-- [License](License)
 - [Migration Guides](Migration-Guides)
+- [License](License) ↗
 
 ***
 
