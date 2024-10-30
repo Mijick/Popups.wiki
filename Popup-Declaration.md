@@ -50,7 +50,7 @@ func onDismiss()
     }
     ```
 2. Declare the body variable
-    - Define the design of your popup inside the body variable.
+    - Define the design of your popup inside the body variable.<br><br>
     ``` swift
     struct BottomCustomPopup: BottomPopup {    
         var body: some View {
