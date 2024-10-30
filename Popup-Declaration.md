@@ -46,3 +46,29 @@ The protocol Popup and its extensions define several functions:
     }
    }
    ```
+3. Implement configurePopup(config: Config) -> Config Method (Optional)
+
+Customize the popup appearance using configuration methods specific to the popup type.
+struct BottomCustomPopup: BottomPopup {    
+    var body: some View {
+        HStack(spacing: 0) {
+            Text("Hello World")
+            Spacer()
+            Button(action: dismiss) { Text("Dismiss") } 
+        }
+        .padding(.vertical, 20)
+        .padding(.leading, 24)
+        .padding(.trailing, 16)
+    }
+    func configurePopup(config: BottomPopupConfig) -> BottomPopupConfig {
+        config
+            .horizontalPadding(20)
+            .bottomPadding(42)
+            .cornerRadius(16)
+    }
+    ...
+}
+
+4. On Dismiss
+
+5. On Focus
