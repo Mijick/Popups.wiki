@@ -19,6 +19,6 @@
 - [Donate](https://buymeacoffee.com/mijick) ↗
 
 ### Say Us Hello
-- [Discord](https://discord.com/invite/dT5V7nm5SC)
-- [Linkedin]()
-- [Medium](https://medium.com/@mijick)
+- [Discord](https://discord.com/invite/dT5V7nm5SC) ↗
+- [Medium](https://medium.com/@mijick) ↗
+- [Linkedin](https://www.linkedin.com/company/mijick) ↗
