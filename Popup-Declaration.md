@@ -11,15 +11,10 @@ The presentation area must be chosen during the popup declaration, by conforming
 - `BottomPopup` - presents popup view from the bottom
 
 ### Functions in Custom Popup Declaration
-
 The protocol Popup and its extensions define several functions:
-
-func configurePopup(config: Config) -> Config
-
-Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer.
-func onFocus()
-
-Triggered every time a popup is at the top of the stack.
-func onDismiss()
-
-Triggered when a popup is dismissed.
+- func configurePopup(config: Config) -> Config
+   - Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer.
+- func onFocus()
+   - Triggered every time a popup is at the top of the stack.
+- func onDismiss()
+   - Triggered when a popup is dismissed.
