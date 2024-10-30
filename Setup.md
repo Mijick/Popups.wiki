@@ -3,10 +3,6 @@
 ## Setup
 This page will describe the way of setup `MijickPopups`. The code snippet is based on iOS. However, the same code should also work for other platforms like macOS or tvOS.
 
-
-
-The setup can be set:
-
 ### RegisterPopups
 > [!Warning]
 > The method below does not work with Apple Sheets
