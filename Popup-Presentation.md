@@ -7,7 +7,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
 
 ### Available Methods
 - ``func present(popupManagerID: PopupManagerID = .shared)``
-    - Displays the popup in the application window identified by `popupManagerID`.
+    - Displays the popup in the application window identified by popupManagerID (see [Setup](Setup) page for the reference).
 - ``func setCustomID(_ id: String) -> some Popup``
     - test
 - ``func setEnvironmentObject<T: ObservableObject>(_ object: T) -> some Popup``
