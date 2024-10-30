@@ -61,8 +61,9 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-5. **(Optional)** Env Object
-6. **(Optional)** Dismiss After
+5. **(Optional)** Call `setEnvironmentObject()` method<br><br>
+
+6. **(Optional)** Call `dismissAfter()` method<br><br>
 
 ### See also
 - [Setup](Setup)
