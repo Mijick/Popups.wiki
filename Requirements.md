@@ -1,4 +1,4 @@
-| **Platform** | **Minimum Supported Version** |
+| Platform | Minimum Supported Version |
 |----------|----------|
 | iOS | 14.0 |
 | macOS | 12.0 |
