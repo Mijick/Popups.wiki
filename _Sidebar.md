@@ -17,7 +17,7 @@
 
 ### Documentation
 - [License](License)
-- [Migration Guides](Migration Guides)
+- [Migration Guides](Migration-Guides)
 
 ***
 
