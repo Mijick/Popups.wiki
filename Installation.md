@@ -36,4 +36,4 @@ Then, run the following command:
 $ pod install
 ```
 
-After installation, use the newly generated Xcode project file with the .xcworkspace extension.
+After installation, use the newly generated Xcode project file with the `.xcworkspace` extension.
