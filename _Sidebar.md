@@ -12,7 +12,7 @@
 
 ### About
 - [Migration Guides](Migration-Guides)
-- [License](License) ↗
+- [License](https://github.com/Mijick/Popups/blob/main/LICENSE) ↗
 
 ***
 
