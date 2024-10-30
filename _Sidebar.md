@@ -14,6 +14,7 @@
 
 ***
 
-### Documentation
+### Information
 - [License](License)
 - [Migration Guides](Migration-Guides)
+- [Donate](https://buymeacoffee.com/mijick)
