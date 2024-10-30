@@ -73,5 +73,9 @@ class CustomPopupSceneDelegate: PopupSceneDelegate {
 ```
 
 #### Steps
+1. Declare your `CustomPopupSceneDelegate` class inheriting from `PopupSceneDelegate`.
+
+
 1. Declare `AppDelegate` class conforming to `UIApplicationDelegate`.
-2. Within `AppDelegate` declare `func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions)` method
+2. Within `AppDelegate` declare `func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions)` method.
+3. The method should 
