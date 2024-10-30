@@ -27,6 +27,11 @@ This page presents various options for incorporating `MijickPopups` into your ap
 }
 ```
 
+#### Description
+Inside the `@main` structure of your app, call the `registerPopups()` method. It takes two optional arguments:
+- id
+- configBuilder
+
 
 ### Option 2: SceneDelegate
 > [!Important]
