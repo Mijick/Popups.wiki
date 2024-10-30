@@ -12,7 +12,7 @@ The presentation area must be chosen during the popup declaration, by conforming
 
 ### Functions in Custom Popup Declaration
 The protocol Popup and its extensions define several functions:
-- body: some View
+- var body: some View
    - Defines a view to act as a popup 
 - func configurePopup(config: Config) -> Config
    - Configures the popup. If not called, the popup inherits the configuration from GlobalConfigContainer.
