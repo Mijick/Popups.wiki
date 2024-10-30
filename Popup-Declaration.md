@@ -67,6 +67,7 @@ func onDismiss()
     ```
 3. **(Optional)** Implement ``configurePopup(config: Config) -> Config`` method
     - Customize the popup appearance using configuration methods specific to the popup type.
+    - The list of available customization methods can be found [here].(Popup-Configuration)<br><br>
     ``` swift
     struct BottomCustomPopup: BottomPopup {    
         var body: some View {
