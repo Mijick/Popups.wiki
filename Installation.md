@@ -1,4 +1,4 @@
-> In the midst of chaos, there is also opportunity.
+> **In the midst of chaos, there is also opportunity.**
 
 ## Installation
 
