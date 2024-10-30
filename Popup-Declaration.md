@@ -20,3 +20,13 @@ The protocol Popup and its extensions define several functions:
    - Triggered every time a popup is at the top of the stack.
 - func onDismiss()
    - Triggered when a popup is dismissed.
+
+### Step-by-Step Guide
+1. Declare a Structure for Your Popup
+   - Decide where the popup will appear: top, center, or bottom.
+   - Confirm to one of the protocols: TopPopup, CentrePopup, or BottomPopup.<br><br>
+   ``` swift
+   struct BottomCustomPopup: BottomPopup {
+       ...
+   }
+   ```
