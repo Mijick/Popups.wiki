@@ -72,7 +72,23 @@ class AppDelegate: NSObject, UIApplicationDelegate {
 }
 ```
 5. Add `CustomPopupSceneDelegate` as `delegateClass` to the method from **step 4**.
+``` swift
+class AppDelegate: NSObject, UIApplicationDelegate {
+   func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions) -> UISceneConfiguration {
+       let sceneConfig = UISceneConfiguration(name: nil, sessionRole: connectingSceneSession.role)
+       sceneConfig.delegateClass = CustomPopupSceneDelegate.self
+       return sceneConfig
+   }
+}
+```
 6. Inside the `@main` structure of your app, declare new variable: `UIApplicationDelegateAdaptor(AppDelegate.self)`.
+``` swift
+@main struct App_Main: App {
+   @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
+   var body: some Scene { WindowGroup(content: ContentView.init) }
+}
+```
 7. All set!
 ``` swift
 @main struct App_Main: App {
