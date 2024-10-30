@@ -12,33 +12,17 @@ The presentation area must be chosen during the popup declaration, by conforming
 
 ### Methods in Custom Popup Declaration
 The `TopPopup`, `CentrePopup` and `BottomPopup` protocols define several methods:
-
-``` swift
-// DESCRIPTION: Defines a view to act as a popup
-
-var body: some View
-```
-
-``` swift
-// OPTIONAL
-// DESCRIPTION: Configures the popup. If not called, the popup inherits the configuration defined during the setup
-
-func configurePopup(config: Config) -> Config 
-```
-
-``` swift
-// OPTIONAL
-// DESCRIPTION: Triggered every time a popup is at the top of the stack
-
-func onFocus()
-```
-
-``` swift
-// OPTIONAL
-// DESCRIPTION: Triggered when a popup is dismissed
-
-func onDismiss()
-```
+- ``var body: some View``
+    - Defines a view to act as a popup
+- ``func configurePopup(config: Config) -> Config ``
+    - Optional
+    - Configures the popup. If not called, the popup inherits the configuration defined during the setup
+- ``func onFocus()``
+    - Optional
+    - Triggered every time a popup is at the top of the stack
+- ``func onDismiss()``
+    - Optional
+    - Triggered when a popup is dismissed
 
 ### Step-by-Step Guide
 1. Declare a structure for your Popup
