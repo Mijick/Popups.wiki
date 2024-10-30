@@ -10,8 +10,8 @@
 - [Installation](Installation)
 - [Setup](Setup)
 - [Popup Declaration](Popup-Declaration)
-- Interaction with Popups
-- Customization
+- [Popup Presentation](Popup-Presentation)
+- [Popup Customization)(Popup-Customization)
 
 ***
 
