@@ -17,9 +17,3 @@
 ### Documentation
 - [License](License)
 - [Migration Guides](Migration-Guides)
-
-***
-
-### Problems with MijickPopups
-- [How to Report Issues](How-to-Report-Issues)
-- [Human Timeouts](Human-Timeouts)
