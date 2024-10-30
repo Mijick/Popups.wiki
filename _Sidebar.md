@@ -19,4 +19,4 @@
 - [Discord](https://discord.com/invite/dT5V7nm5SC) ↗
 - [Medium](https://medium.com/@mijick) ↗
 - [Linkedin](https://www.linkedin.com/company/mijick) ↗
-- [Donate](https://buymeacoffee.com/mijick) ↗
+- [Become a Sponsor](https://buymeacoffee.com/mijick) ↗
