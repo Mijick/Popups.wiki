@@ -37,8 +37,6 @@ The protocol Popup define several methods:
   func onDismiss()
   ```
 
-<br>
-
 ### Step-by-Step Guide
 1. Declare a Structure for Your Popup
    - Decide where the popup will appear: top, center, or bottom.
