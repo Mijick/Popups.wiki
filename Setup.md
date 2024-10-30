@@ -29,7 +29,7 @@ This page presents various options for incorporating `MijickPopups` into your ap
 
 #### Description
 Inside the `@main` structure of your app, call the `registerPopups()` method. It takes two optional arguments:
-- **id** - It is possible to register a separate PopupManager for each window. This is useful for applications that work with multiple windows.
+- **id** - It is possible to register a separate popup stack for each window. This is useful for applications that work with multiple windows.
 - **configBuilder** - Default configuration for all popups.
 
 
