@@ -6,6 +6,8 @@
 
 ### Available Methods
 
+### Step-by-Step Guide
+
 ### See also
 - [Setup](Setup)
 - [Popup Declaration](Popup-Declaration)
