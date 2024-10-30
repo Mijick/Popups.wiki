@@ -34,13 +34,9 @@ Inside the `@main` structure of your app, call the `registerPopups()` method. It
 
 
 
-
-
-
-
 ### Option 2: SceneDelegate
-> [!Important]
-> The method does work only with iOS
+> [!Note]
+> This method works ONLY with iOS
 
 
 
