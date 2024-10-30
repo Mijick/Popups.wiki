@@ -22,5 +22,5 @@
 ***
 
 ### Problems with MijickPopups
-- How to Report Issues
-- Human Timeouts
+- [How to Report Issues](How-to-Report-Issues)
+- [Human Timeouts](Human-Timeouts)
