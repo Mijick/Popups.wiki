@@ -21,3 +21,8 @@
 - [Issues](https://github.com/Mijick/Popups/issues) ↗
 - [Contribution Guidelines](https://github.com/Mijick/Popups/blob/main/.github/CONTRIBUTING.md) ↗
 - [Donate](https://buymeacoffee.com/mijick) ↗
+
+### Our social media
+- [Discord]()
+- [Linkedin]()
+- [Medium]()
