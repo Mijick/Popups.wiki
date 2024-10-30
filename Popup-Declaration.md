@@ -7,3 +7,7 @@ The presentation area must be declared during the popup declaration, by conformi
 - `TopPopup` - presents popup view from the top
 - `CentrePopup` - presents popup view from the center
 - `BottomPopup` - presents popup view from the bottom
+
+
+### Example
+To make the description a little clearer, let's do a mini-task where we create our first popup, which should be presented from the bottom of the screen of your device.
