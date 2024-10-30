@@ -12,8 +12,20 @@
 
 ## Cocoapods
 [CocoaPods](http://cocoapods.org/) is a dependency manager for Swift and Objective-C Cocoa projects. You can install it with the following command:
-```
+
+``` bash
 $ sudo gem install cocoapods
 ```
 
-Once installed, generate Pod file for your project
+Once installed, specify `MijickPopups` to a target in your Podfile:
+``` Ruby
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '12.0'
+use_frameworks!
+
+target 'MyApp' do
+  # your other pod
+  # ...
+  pod 'MijickPopups', '~> 3.0.0'
+end
+```
