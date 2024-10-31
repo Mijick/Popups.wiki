@@ -8,6 +8,7 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 ### Global
 
 #### Overview
+Allows you to set default behaviors and styles for all popups across your application. The following sections provide an example of use and list the available methods.
 
 #### Code Example
 ``` swift
