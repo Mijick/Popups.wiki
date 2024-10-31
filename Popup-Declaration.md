@@ -2,7 +2,7 @@
 
 ## Popup Declaration
 
-### Description
+### Overview
 The framework provides the ability to present a view as a popup in one of three predefined areas - `Top`, `Centre` or `Bottom`.<br>
 The presentation area must be chosen during the popup declaration, by conforming to one of the selected protocols:
 
