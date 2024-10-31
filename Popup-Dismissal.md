@@ -35,6 +35,16 @@ PopupManager.dismissLastPopup()
 ```
 
 #### Dismissing all the popups of a specified type
+``` swift
+// Inside a View
+Button(action: { dismissPopup(MyPopup.self) }) {
+    Text("Dismiss Popup")
+}
+```
+``` swift
+// Outside a View
+PopupManager.dismissPopup(MyPopup.self)
+```
 
 #### Dismissing all the popups of a specified ID
 
