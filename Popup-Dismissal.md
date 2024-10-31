@@ -34,6 +34,18 @@ Button(action: { dismissLastPopup() }) {
 PopupManager.dismissLastPopup()
 ```
 
+#### Dismissing all the popups of a specified ID
+``` swift
+// Inside a View
+Button(action: { dismissPopup("customPopupIdentifier") }) {
+    Text("Dismiss Popup")
+}
+```
+``` swift
+// Outside a View
+PopupManager.dismissPopup("customPopupIdentifier")
+```
+
 #### Dismissing all the popups of a specified type
 ``` swift
 // Inside a View
@@ -46,7 +58,7 @@ Button(action: { dismissPopup(MyPopup.self) }) {
 PopupManager.dismissPopup(MyPopup.self)
 ```
 
-#### Dismissing all the popups of a specified ID
+
 
 #### Dismissing all the popups
 
