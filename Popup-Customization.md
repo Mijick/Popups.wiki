@@ -78,14 +78,14 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 - `ignoreSafeArea(edges: Edge.Set) -> Self`
     - Expands the safe area of a popup.
     - For `Top` and `Bottom` popups.
+- `heightMode(_ value: HeightMode) -> Self`
+    - Sets the height for the popup.
+    - For `Top` and `Bottom` popups.
 - `dragDetents(_ value: [DragDetent]) -> Self`
     - Sets the available detents for the popup.
     - For `Top` and `Bottom` popups.
 - `enableDragGesture(_ value: Bool) -> Self`
     - Enables or disables the drag gesture for interacting with popups.
-    - For `Top` and `Bottom` popups.
-- ``
-    - a
     - For `Top` and `Bottom` popups.
 
 
