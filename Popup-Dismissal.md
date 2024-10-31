@@ -22,6 +22,15 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 >[!Note] 
 >In this section, we are using a popup structure declared [here](Popup-Declaration).
 
+#### Dismissing the active popup
+
+#### Dismissing all the popups of a specified type
+
+#### Dismissing all the popups of a specified ID
+
+#### Dismissing all the popups
+
+
 ### See also
 - [Setup](Setup)
 - [Popup Declaration](Popup-Declaration)
