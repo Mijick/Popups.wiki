@@ -2,7 +2,7 @@
 
 ## Popup Customization
 
-### Description
+### Overview
 
 ### Available Methods
 
