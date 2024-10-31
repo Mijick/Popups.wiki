@@ -6,6 +6,10 @@
 
 ### Available Methods
 
+#### Vertical & Centre
+
+#### Only Vertical
+
 ### Usage
 
 ### See also
