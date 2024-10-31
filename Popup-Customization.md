@@ -54,6 +54,40 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 
 #### Available Methods
 
+- `popupHorizontalPadding(_ value: CGFloat) -> Self`
+    - Sets the horizontal padding of the popup.
+    - For `Top`, `Centre` and `Bottom` popups.
+- ``
+    - a
+    - For `Top`, `Centre` and `Bottom` popups.
+- ``
+    - a
+    - For `Top`, `Centre` and `Bottom` popups.
+- ``
+    - a
+    - For `Top`, `Centre` and `Bottom` popups.
+- ``
+    - a
+    - For `Top`, `Centre` and `Bottom` popups.
+- ``
+    - a
+    - For `Top` and `Bottom` popups.
+- ``
+    - a
+    - For `Top` and `Bottom` popups.
+- ``
+    - a
+    - For `Top` and `Bottom` popups.
+- ``
+    - a
+    - For `Top` and `Bottom` popups.
+- ``
+    - a
+    - For `Top` and `Bottom` popups.
+- ``
+    - a
+    - For `Top` and `Bottom` popups.
+
 
 ### See also
 - [Setup](Setup)
