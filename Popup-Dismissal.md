@@ -2,7 +2,7 @@
 
 ## Popup Dismissal
 
-### Description
+### Overview
 
 ### Available Methods
 
