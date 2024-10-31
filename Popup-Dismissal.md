@@ -14,8 +14,9 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 - ``func dismissPopup(_ id: String, popupManagerID: PopupManagerID = .shared)``
     - Dismisses all popups with the specified identifier from the stack.
 - ``func dismissPopup<P: Popup>(_ type: P.Type, popupManagerID: PopupManagerID = .shared)``
-    - aaa
+    - Dismisses all popups of the provided type from the stack.
 - ``func dismissAllPopups(popupManagerID: PopupManagerID = .shared)``
+    - Dismisses all popups from the stack.
 
 ### Step-by-Step Guide
 
