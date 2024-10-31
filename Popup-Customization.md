@@ -7,9 +7,9 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 
 ### Global Methods
 
-#### Vertical & Centre
+#### For `Top`, `Centre` and `Bottom` popups
 
-#### Only Vertical
+#### For `Top` and `Bottom` popups
 
 #### Usage
 
