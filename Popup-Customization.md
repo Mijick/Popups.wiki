@@ -31,20 +31,19 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 
 - `popupTopPadding(_ value: CGFloat) -> Self`
     - a
-    - a
+    - For `Top` and `Bottom` popups.
 - `popupBottomPadding(_ value: CGFloat) -> Self`
     - a
-    - a
+    - For `Top` and `Bottom` popups.
 - `dragThreshold(_ value: CGFloat) -> Self`
     - a
-    - a
+    - For `Top` and `Bottom` popups.
 - `enableStacking(_ value: Bool) -> Self`
     - a
-    - a
+    - For `Top` and `Bottom` popups.
 - `enableDragGesture(_ value: Bool) -> Self`
     - a
-    - a
-
+    - For `Top` and `Bottom` popups.
 
 
 #### For `Top`, `Centre` and `Bottom` popups
