@@ -46,13 +46,6 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
     - For `Top` and `Bottom` popups.
 
 
-#### For `Top`, `Centre` and `Bottom` popups
-
-#### For `Top` and `Bottom` popups
-
-#### Usage
-
-
 ### Locally
 
 #### Vertical & Centre
