@@ -8,7 +8,8 @@
 3. [Setup](Setup)
 4. [Popup Declaration](Popup-Declaration)
 5. [Popup Presentation](Popup-Presentation)
-6. [Popup Customization](Popup-Customization)
+6. [Popup Dismissal](Popup-Dismissal)
+7. [Popup Customization](Popup-Customization)
 
 ## Communication
 > [!Important]
