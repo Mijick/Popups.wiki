@@ -16,6 +16,19 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 - `popupHorizontalPadding(_ value: CGFloat) -> Self`
     - Sets the horizontal padding of the popup.
     - For `Top`, `Centre` and `Bottom` popups.
+- `cornerRadius(_ value: CGFloat) -> Self`
+    - a
+    - a
+- `backgroundColor(_ color: Color) -> Self`
+    - a
+    - a
+- `overlayColor(_ color: Color) -> Self`
+    - a
+    - a
+- `tapOutsideToDismissPopup(_ value: Bool) -> Self`
+    - a
+    - a
+
 
 
 
