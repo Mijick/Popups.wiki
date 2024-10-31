@@ -4,13 +4,23 @@
 
 ### Overview
 
-### Available Methods
+### Global Methods
 
 #### Vertical & Centre
 
 #### Only Vertical
 
-### Usage
+#### Usage
+
+
+### Local Methods
+
+#### Vertical & Centre
+
+#### Only Vertical
+
+#### Usage
+
 
 ### See also
 - [Setup](Setup)
