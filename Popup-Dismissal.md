@@ -18,9 +18,7 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 - ``func dismissAllPopups(popupManagerID: PopupManagerID = .shared)``
     - Dismisses all popups from the stack.
 
-### Code Examples
->[!Note] 
->In this section, we are using a popup structure declared [here](Popup-Declaration).
+### Usage
 
 #### Dismissing the active popup
 ``` swift
