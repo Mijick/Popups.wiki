@@ -2,7 +2,7 @@
 
 ## Popup Presentation
 
-### Description
+### Overview
 Presenting a popup is as simple as using the `.present()` method with your defined Popup structure (see [Popup Declaration](Popup-Declaration) page for the reference). Furthermore, there are several other methods available that can be used to better meet your specific requirements.
 
 ### Available Methods
