@@ -58,9 +58,17 @@ Button(action: { dismissPopup(MyPopup.self) }) {
 PopupManager.dismissPopup(MyPopup.self)
 ```
 
-
-
 #### Dismissing all the popups
+``` swift
+// Inside a View
+Button(action: { dismissAllPopups() {
+    Text("Dismiss Popup")
+}
+```
+``` swift
+// Outside a View
+PopupManager.dismissAllPopups()
+```
 
 
 ### See also
