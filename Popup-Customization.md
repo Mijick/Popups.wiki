@@ -3,6 +3,7 @@
 ## Popup Customization
 
 ### Overview
+Lorem ipsum
 
 ### Global Methods
 
