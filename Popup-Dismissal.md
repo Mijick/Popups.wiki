@@ -23,6 +23,12 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 >In this section, we are using a popup structure declared [here](Popup-Declaration).
 
 #### Dismissing the active popup
+``` swift
+    // Inside a View
+    Button(action: { dismissLastPopup() }) {
+        Text("Dismiss Popup")
+    }
+```
 
 #### Dismissing all the popups of a specified type
 
