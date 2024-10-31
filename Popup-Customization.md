@@ -10,6 +10,24 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 #### Overview
 
 #### Code Example
+``` swift
+@main struct App_Main: App {
+    var body: some Scene { WindowGroup {
+        ContentView()
+            .registerPopups { config in config
+                .vertical { $0
+                    .enableDragGesture(true)
+                    .tapOutsideToDismissPopup(true)
+                    .cornerRadius(32)
+                }
+                .centre { $0
+                    .tapOutsideToDismissPopup(false)
+                    .backgroundColor(.white)
+                }
+            }
+    }}
+}
+```
 
 #### Available Methods
 
