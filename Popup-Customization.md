@@ -69,20 +69,20 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 - `tapOutsideToDismissPopup(_ value: Bool) -> Self`
     - Enables or disables the dismissal of the popup when touched outside.
     - For `Top`, `Centre` and `Bottom` popups.
-- ``
-    - a
+- `popupTopPadding(_ value: CGFloat) -> Self`
+    - Sets the top padding of the popup.
     - For `Top` and `Bottom` popups.
-- ``
-    - a
+- `popupBottomPadding(_ value: CGFloat) -> Self`
+    - Sets the bottom padding of the popup.
     - For `Top` and `Bottom` popups.
-- ``
-    - a
+- `ignoreSafeArea(edges: Edge.Set) -> Self`
+    - Expands the safe area of a popup.
     - For `Top` and `Bottom` popups.
-- ``
-    - a
+- `dragDetents(_ value: [DragDetent]) -> Self`
+    - Sets the available detents for the popup.
     - For `Top` and `Bottom` popups.
-- ``
-    - a
+- `enableDragGesture(_ value: Bool) -> Self`
+    - Enables or disables the drag gesture for interacting with popups.
     - For `Top` and `Bottom` popups.
 - ``
     - a
