@@ -69,6 +69,19 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 #### Overview
 
 #### Code Example
+``` swift
+struct BottomPopupExample: BottomPopup {
+    func configurePopup(config: BottomPopupConfig) -> BottomPopupConfig {
+        config
+            .heightMode(.auto)
+            .cornerRadius(44)
+            .dragDetents([.fraction(1.2), .fraction(1.4), .large])
+    }
+    var body: some View {
+        Text("Hello Kitty")
+    }
+}
+```
 
 #### Available Methods
 
