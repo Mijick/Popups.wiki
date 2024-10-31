@@ -7,6 +7,7 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 
 ### Available Methods
 - ``func dismissLastPopup(popupManagerID: PopupManagerID = .shared)``
+    - Dismisses the currently active popup. 
 - ``func dismissPopup(_ id: String, popupManagerID: PopupManagerID = .shared)``
 - ``func dismissPopup<P: Popup>(_ type: P.Type, popupManagerID: PopupManagerID = .shared)``
 - ``func dismissAllPopups(popupManagerID: PopupManagerID = .shared)``
