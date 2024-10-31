@@ -48,11 +48,11 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
 
 ### Local
 
-#### Vertical & Centre
+#### Overview
 
-#### Only Vertical
+#### Code Example
 
-#### Usage
+#### Available Methods
 
 
 ### See also
