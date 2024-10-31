@@ -7,9 +7,10 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 
 ### Available Methods
 >[!Important]
-> Ensure that you try to remove the popup from the correct popup stack. See [Setup](Setup) and [Popup Presentation](Popup-Presentation) pages for the reference. 
+> All the methods below take an optional argument, `popupManagerID`, which specifies the ID of the popup stack registered for a specific window (see [Setup](Setup) and [Popup Presentation](Popup-Presentation) pages for the reference). If popup stack was registered for more than one window, please ensure that you try to remove the popup from the correct popup stack. 
+
 - ``func dismissLastPopup(popupManagerID: PopupManagerID = .shared)``
-    - Dismisses the currently active popup. Takes an optional argument, `popupManagerID`, which specifies the ID of the popup stack registered for a specific window (see [Setup](Setup) and [Popup Presentation](Popup-Presentation) pages for the reference).
+    - Dismisses the currently active popup.
 - ``func dismissPopup(_ id: String, popupManagerID: PopupManagerID = .shared)``
     - Dismisses all popups with the specified identifier from the stack.
 - ``func dismissPopup<P: Popup>(_ type: P.Type, popupManagerID: PopupManagerID = .shared)``
