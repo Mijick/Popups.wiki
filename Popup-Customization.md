@@ -18,17 +18,16 @@ Popups can be customized from two places: globally during [Setup](Setup) or indi
     - For `Top`, `Centre` and `Bottom` popups.
 - `cornerRadius(_ value: CGFloat) -> Self`
     - a
-    - a
+    - For `Top`, `Centre` and `Bottom` popups.
 - `backgroundColor(_ color: Color) -> Self`
     - a
-    - a
+    - For `Top`, `Centre` and `Bottom` popups.
 - `overlayColor(_ color: Color) -> Self`
     - a
-    - a
+    - For `Top`, `Centre` and `Bottom` popups.
 - `tapOutsideToDismissPopup(_ value: Bool) -> Self`
     - a
-    - a
-
+    - For `Top`, `Centre` and `Bottom` popups.
 
 - `popupTopPadding(_ value: CGFloat) -> Self`
     - a
