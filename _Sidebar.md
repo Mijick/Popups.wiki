@@ -6,7 +6,7 @@
 - [Popup Presentation](Popup-Presentation)
 - [Popup Dismissal](Popup-Dismissal)
 - [Popup Customization](Popup-Customization)
-- [Examples](Examples)
+- [Demo Project](https://link.mijick.com/popups-demo) ↗
 
 ### Information
 - [Migration Guides](Migration-Guides)
