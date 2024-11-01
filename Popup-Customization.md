@@ -68,6 +68,7 @@ Allows you to set default behaviors and styles for all popups across your applic
 ### Local
 
 #### Overview
+Allows you to override the global settings for specific popups, providing flexibility for individual customization. The following sections provide an example of use and list the available methods.
 
 #### Code Example
 ``` swift
