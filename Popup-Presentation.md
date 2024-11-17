@@ -31,7 +31,7 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
     ```
-3. **(Optional)** The `present()` method can also be called with a custom `popupStackID`. To do so, first register the popupManagerID during the setup and then call the `present()` method with the registered ID<br>
+3. **(Optional)** The `present()` method can also be called with a custom `popupStackID`. To do so, first register the popupStackID during the setup and then call the `present()` method with the registered ID<br>
     ``` swift
     @main struct MyApp: App {
         var body: some Scene {
@@ -41,14 +41,16 @@ Presenting a popup is as simple as using the `.present()` method with your defin
         }
     }
 
-    extension PopupManagerID {
+    extension PopupStackID {
         static let custom1: Self = .init(rawValue: "custom1")
     }
 
     class SettingsViewModel: ObservableObject {
         func saveSettings() {
             (...)
-            BottomCustomPopup().present(popupManagerID: .custom1)
+            Task {
+                await BottomCustomPopup().present(popupStackID: .custom1)
+            }
         }
     }
     ```
@@ -57,9 +59,11 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     class SettingsViewModel: ObservableObject {
         func saveSettings() {
             (...)
-            BottomCustomPopup()
-                .setCustomID("customID")
-                .present()
+            Task {
+                await BottomCustomPopup()
+                    .setCustomID("customID")
+                    .present()
+            }
         }
     }
     ```
