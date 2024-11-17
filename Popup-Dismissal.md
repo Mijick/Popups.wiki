@@ -7,15 +7,15 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 
 ### Available Methods
 >[!Important]
-> All the methods below take an optional argument, `popupManagerID`, which specifies the ID of the popup stack registered for a specific window (see [Setup](Setup) and [Popup Presentation](Popup-Presentation) pages for the reference). If more than one popup stack is registered, please ensure that you are dismissing the popup from the correct stack.
+> All the methods below take an optional argument, `popupStackID`, which specifies the ID of the popup stack registered for a specific window (see [Setup](Setup) and [Popup Presentation](Popup-Presentation) pages for the reference). If more than one popup stack is registered, please ensure that you are dismissing the popup from the correct stack.
 
-- ``func dismissLastPopup(popupManagerID: PopupManagerID = .shared)``
+- ``func dismissLastPopup(popupStackID: PopupManagerID = .shared)``
     - Dismisses the currently active popup.
-- ``func dismissPopup(_ id: String, popupManagerID: PopupManagerID = .shared)``
+- ``func dismissPopup(_ id: String, popupStackID: PopupManagerID = .shared)``
     - Dismisses all popups with the specified identifier from the stack.
-- ``func dismissPopup<P: Popup>(_ type: P.Type, popupManagerID: PopupManagerID = .shared)``
+- ``func dismissPopup<P: Popup>(_ type: P.Type, popupStackID: PopupManagerID = .shared)``
     - Dismisses all popups of the provided type from the stack.
-- ``func dismissAllPopups(popupManagerID: PopupManagerID = .shared)``
+- ``func dismissAllPopups(popupStackID: PopupManagerID = .shared)``
     - Dismisses all popups from the stack.
 
 ### Usage
