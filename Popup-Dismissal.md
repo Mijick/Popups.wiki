@@ -59,7 +59,7 @@ await PopupStack.dismissPopup(MyPopup.self)
 #### Dismissing all the popups
 ``` swift
 // Inside a View
-Button(action: { Task { await dismissAllPopups() }) {
+Button(action: { Task { await dismissAllPopups() }}) {
     Text("Dismiss Popup")
 }
 ```
