@@ -21,7 +21,7 @@ Allows you to set default behaviors and styles for all popups across your applic
                     .tapOutsideToDismissPopup(true)
                     .cornerRadius(32)
                 }
-                .centre { $0
+                .center { $0
                     .tapOutsideToDismissPopup(false)
                     .backgroundColor(.white)
                 }
@@ -34,19 +34,19 @@ Allows you to set default behaviors and styles for all popups across your applic
 
 - `popupHorizontalPadding(_ value: CGFloat) -> Self`
     - Sets the horizontal padding of the popup.
-    - For `Top`, `Centre` and `Bottom` popups.
+    - For `Top`, `Center` and `Bottom` popups.
 - `cornerRadius(_ value: CGFloat) -> Self`
     - Sets the corner radius of the popup background.
-    - For `Top`, `Centre` and `Bottom` popups.
+    - For `Top`, `Center` and `Bottom` popups.
 - `backgroundColor(_ color: Color) -> Self`
     - Sets the background color of the popup.
-    - For `Top`, `Centre` and `Bottom` popups.
+    - For `Top`, `Center` and `Bottom` popups.
 - `overlayColor(_ color: Color) -> Self`
     - Sets the color of the overlay behind the popup.
-    - For `Top`, `Centre` and `Bottom` popups.
+    - For `Top`, `Center` and `Bottom` popups.
 - `tapOutsideToDismissPopup(_ value: Bool) -> Self`
     - Enables or disables the dismissal of the popup when touched outside.
-    - For `Top`, `Centre` and `Bottom` popups.
+    - For `Top`, `Center` and `Bottom` popups.
 
 - `popupTopPadding(_ value: CGFloat) -> Self`
     - Sets the top padding of the popup.
