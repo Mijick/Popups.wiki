@@ -74,9 +74,11 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     
         var body: some View {
             Button("Show Popup") {
-                MyPopup()
-                    .setEnvironmentObject(myObject)
-                    .present(popupManagerID: .custom1)
+                Task {
+                    await BottomCustomPopup()
+                        .setEnvironmentObject(myObject)
+                        .present(popupStackID: .custom1)
+                }
             }
         }
     }
@@ -87,10 +89,12 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     class SettingsViewModel: ObservableObject {
         func saveSettings() {
             (...)
-            BottomCustomPopup()
-                .setCustomID("customID")
-                .dismissAfter(5)
-                .present()
+            Task {
+                await BottomCustomPopup()
+                    .setCustomID("customID")
+                    .dismissAfter(5)
+                    .present()
+            }
         }
     }
     ```
