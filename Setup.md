@@ -18,7 +18,7 @@ This page presents various options for incorporating `MijickPopups` into your ap
                    .tapOutsideToDismissPopup(true)
                    .cornerRadius(32)
                }
-               .centre { $0
+               .center { $0
                    .tapOutsideToDismissPopup(false)
                    .backgroundColor(.white)
                }
