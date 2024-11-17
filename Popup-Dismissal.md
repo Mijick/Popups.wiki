@@ -29,7 +29,7 @@ Button(action: { dismissLastPopup() }) {
 ```
 ``` swift
 // Outside a View
-PopupManager.dismissLastPopup()
+PopupStack.dismissLastPopup()
 ```
 
 #### Dismissing all the popups of a specified ID
@@ -41,7 +41,7 @@ Button(action: { dismissPopup("customPopupIdentifier") }) {
 ```
 ``` swift
 // Outside a View
-PopupManager.dismissPopup("customPopupIdentifier")
+PopupStack.dismissPopup("customPopupIdentifier")
 ```
 
 #### Dismissing all the popups of a specified type
@@ -53,7 +53,7 @@ Button(action: { dismissPopup(MyPopup.self) }) {
 ```
 ``` swift
 // Outside a View
-PopupManager.dismissPopup(MyPopup.self)
+PopupStack.dismissPopup(MyPopup.self)
 ```
 
 #### Dismissing all the popups
@@ -65,7 +65,7 @@ Button(action: { dismissAllPopups() {
 ```
 ``` swift
 // Outside a View
-PopupManager.dismissAllPopups()
+PopupStack.dismissAllPopups()
 ```
 
 
