@@ -3,15 +3,15 @@
 ## Popup Declaration
 
 ### Overview
-The framework provides the ability to present a view as a popup in one of three predefined areas - `Top`, `Centre` or `Bottom`.<br>
+The framework provides the ability to present a view as a popup in one of three predefined areas - `Top`, `Center` or `Bottom`.<br>
 The presentation area must be chosen during the popup declaration, by conforming to one of the selected protocols:
 
 - `TopPopup` - presents popup view from the top
-- `CentrePopup` - presents popup view from the center
+- `CenterPopup` - presents popup view from the center
 - `BottomPopup` - presents popup view from the bottom
 
 ### Methods in Custom Popup Declaration
-The `TopPopup`, `CentrePopup` and `BottomPopup` protocols define several methods:
+The `TopPopup`, `CenterPopup` and `BottomPopup` protocols define several methods:
 - ``var body: some View``
     - Defines a view to act as a popup
 - ``func configurePopup(config: Config) -> Config ``
@@ -27,7 +27,7 @@ The `TopPopup`, `CentrePopup` and `BottomPopup` protocols define several methods
 ### Step-by-Step Guide
 1. Declare a structure for your Popup
     - Decide where the popup will appear: top, center, or bottom.
-    - Confirm to one of the protocols: `TopPopup`, `CentrePopup`, or `BottomPopup`.<br><br>
+    - Confirm to one of the protocols: `TopPopup`, `CenterPopup`, or `BottomPopup`.<br><br>
     ``` swift
     struct BottomCustomPopup: BottomPopup {
         ...
