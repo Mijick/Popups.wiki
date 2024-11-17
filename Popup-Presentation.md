@@ -25,7 +25,9 @@ Presenting a popup is as simple as using the `.present()` method with your defin
     class SettingsViewModel: ObservableObject {
         func saveSettings() {
             (...)
-            BottomCustomPopup().present()
+            Task {
+                await BottomCustomPopup().present()
+            }
         }
     }
     ```
