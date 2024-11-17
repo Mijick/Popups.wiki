@@ -26,7 +26,7 @@ use_frameworks!
 target 'MyApp' do
   # your other pod
   # ...
-  pod 'MijickPopups', '~> 3.0.0'
+  pod 'MijickPopups', '~> 4.0.0'
 end
 ```
 
