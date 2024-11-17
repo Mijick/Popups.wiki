@@ -2,6 +2,9 @@
 
 ## Migration Guides
 
+### 3.x.x -> 4.0.0
+
+
 ### 2.x.x -> 3.0.0
 - **Package Name**: We changed the library name from `MijickPopupView` to `MijickPopups`
 - **Setup**: Method `implementPopupView()` has been renamed to `registerPopups()`
@@ -11,6 +14,3 @@
 - **Popup Presentation**: The `showAndStack()` method was renamed to `present()`. The method `showAndReplace()` has been removed
 - **Popup Dismissal**: Method `dismiss()` was renamed to `dismissLastPopup()`
 - **Popup Customization**: Minor changes have been made to the naming
-
-
-### 3.x.x -> 4.0.0
