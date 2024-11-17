@@ -58,7 +58,7 @@ The `TopPopup`, `CenterPopup` and `BottomPopup` protocols define several methods
             HStack(spacing: 0) {
                 Text("Hello World")
                 Spacer()
-                Button(action: { dismissLastPopup() }) { Text("Dismiss") }
+                Button(action: { Task { await dismissLastPopup() }}) { Text("Dismiss") }
             }
             .padding(.vertical, 20)
             .padding(.leading, 24)
@@ -80,7 +80,7 @@ The `TopPopup`, `CenterPopup` and `BottomPopup` protocols define several methods
             HStack(spacing: 0) {
                 Text("Hello World")
                 Spacer()
-                Button(action: { dismissLastPopup() }) { Text("Dismiss") }
+                Button(action: { Task { await dismissLastPopup() }}) { Text("Dismiss") }
             }
             .padding(.vertical, 20)
             .padding(.leading, 24)
@@ -105,7 +105,7 @@ The `TopPopup`, `CenterPopup` and `BottomPopup` protocols define several methods
             HStack(spacing: 0) {
                 Text("Hello World")
                 Spacer()
-                Button(action: { dismissLastPopup() }) { Text("Dismiss") }
+                Button(action: { Task { await dismissLastPopup() }}) { Text("Dismiss") }
             }
             .padding(.vertical, 20)
             .padding(.leading, 24)
