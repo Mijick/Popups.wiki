@@ -4,7 +4,7 @@
 
 ### Swift Package Manager
 1. Select File ⭢ Add Package Dependencies. Enter `https://github.com/Mijick/Popups.git` in the "Choose Package Repository" dialog.
-2. In the next page, specify the version resolving rule as "Up to Next Major" with `3.0.0` as its earliest version.
+2. In the next page, specify the version resolving rule as "Up to Next Major" with `4.0.0` as its earliest version.
 3. After Xcode checking out the source and resolving the version, you can choose the `MijickPopups` framework and add it to your app target.
 
 ![Screenshot](https://github.com/user-attachments/assets/d4c96592-eecf-4418-b5d5-4614a9f3a327)
