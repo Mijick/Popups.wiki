@@ -23,49 +23,49 @@ Dismissing a popup can be done in two ways - If you are working within the conte
 #### Dismissing the active popup
 ``` swift
 // Inside a View
-Button(action: { dismissLastPopup() }) {
+Button(action: { Task { await dismissLastPopup() }}) {
     Text("Dismiss Popup")
 }
 ```
 ``` swift
 // Outside a View
-PopupStack.dismissLastPopup()
+await PopupStack.dismissLastPopup()
 ```
 
 #### Dismissing all the popups of a specified ID
 ``` swift
 // Inside a View
-Button(action: { dismissPopup("customPopupIdentifier") }) {
+Button(action: { Task { await dismissPopup("customPopupIdentifier") }}) {
     Text("Dismiss Popup")
 }
 ```
 ``` swift
 // Outside a View
-PopupStack.dismissPopup("customPopupIdentifier")
+await PopupStack.dismissPopup("customPopupIdentifier")
 ```
 
 #### Dismissing all the popups of a specified type
 ``` swift
 // Inside a View
-Button(action: { dismissPopup(MyPopup.self) }) {
+Button(action: { Task { await dismissPopup(MyPopup.self) }}) {
     Text("Dismiss Popup")
 }
 ```
 ``` swift
 // Outside a View
-PopupStack.dismissPopup(MyPopup.self)
+await PopupStack.dismissPopup(MyPopup.self)
 ```
 
 #### Dismissing all the popups
 ``` swift
 // Inside a View
-Button(action: { dismissAllPopups() {
+Button(action: { Task { await dismissAllPopups() }) {
     Text("Dismiss Popup")
 }
 ```
 ``` swift
 // Outside a View
-PopupStack.dismissAllPopups()
+await PopupStack.dismissAllPopups()
 ```
 
 
