@@ -6,8 +6,8 @@
 Presenting a popup is as simple as using the `.present()` method with your defined Popup structure (see [Popup Declaration](Popup-Declaration) page for the reference). Furthermore, there are several other methods available that can be used to better meet your specific requirements.
 
 ### Available Methods
-- ``func present(popupManagerID: PopupManagerID = .shared) async``
-    - Displays the popup in the application window identified by popupManagerID (see [Setup](Setup) page for the reference).
+- ``func present(popupStackID: PopupStackID = .shared) async``
+    - Displays the popup in the application window identified by popupStackID (see [Setup](Setup) page for the reference).
 - ``func setCustomID(_ id: String) async -> some Popup``
     - Optional
     - Assigns a custom identifier to a popup, allowing for more precise control over individual popups, especially useful if you need to manage multiple popups of the same type.
