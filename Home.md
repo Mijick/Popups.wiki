@@ -20,6 +20,7 @@
 
 ## Migration Guide
 - [2.x.x -> 3.0.0](https://github.com/Mijick/Popups/releases/tag/3.0.0)
+- [3.x.x -> 4.0.0](https://github.com/Mijick/Popups/releases/tag/4.0.0)
 
 ## Changelog
 We try to describe each change in the commit descriptions, so please refer to them for more information.
