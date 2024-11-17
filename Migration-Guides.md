@@ -3,6 +3,10 @@
 ## Migration Guides
 
 ### 3.x.x -> 4.0.0
+- **Overall**: We decided to keep the language consistency, so we renamed all attributes and methods containing the word ``Centre`` to ``Center``
+- **Overall**: We renamed ``PopupManager`` to ``PopupStack``and, respectively, ``PopupManagerID`` to ``PopupStackID`` 
+- **Popup Presentation**: All the methods, i.e. ``present()``, ``setCustomID()``, ``setEnvironmentObject()`` and ``dismissAfter()``, are now asynchronous. This was motivated by the concern that popups should be called from the main thread
+- **Popup Dismissal**: All the methods, i.e. ``dismissLastPopup()``, ``dismissPopup()``, ``dismissAllPopups()``, are now asynchronous. This was motivated by the concern that popups should be dismissed from the main thread
 
 
 ### 2.x.x -> 3.0.0
