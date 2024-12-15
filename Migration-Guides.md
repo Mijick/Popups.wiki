@@ -1,4 +1,4 @@
-> **Tak, by nam się serce śmiało do ogromnych, wielkich rzeczy. A tu pospolitość skrzeczy...**
+> **Życie jest jakąś formą trwania obleczonej w ciała informacji.**
 
 ## Migration Guides
 
