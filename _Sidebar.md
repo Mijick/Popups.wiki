@@ -12,7 +12,7 @@
 - [Migration Guides](Migration-Guides)
 - [Roadmap](https://link.mijick.com/roadmap) ↗
 - [Issues](https://github.com/Mijick/Popups/issues) ↗
-- [Contribution Guidelines](https://link.mijick.com/contribution-guidelines) ↗
+- [Contribution Guidelines](https://github.com/Mijick/Popups/blob/main/.github/CONTRIBUTING.md) ↗
 - [License](https://github.com/Mijick/Popups/blob/main/LICENSE) ↗
 
 ### More Resources
