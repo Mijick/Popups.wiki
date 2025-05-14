@@ -16,7 +16,7 @@
 - [License](https://github.com/Mijick/Popups/blob/main/LICENSE) ↗
 
 ### More Resources
-- [Try our newest app](https://link.mijick.com/app) ↗
+- [Try our macOS App](https://link.mijick.com/app) ↗
 - [Become a Sponsor](https://link.mijick.com/buymeacoffee) ↗
 - [Discord](https://link.mijick.com/discord) ↗
 - [Medium](https://link.mijick.com/medium) ↗
