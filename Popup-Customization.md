@@ -64,6 +64,10 @@ Allows you to set default behaviors and styles for all popups across your applic
     - Enables or disables the drag gesture for interacting with popups.
     - For `Top` and `Bottom` popups.
 
+- dragGestureAreaSize(_ value: CGFloat) -> Self
+  - Defines the vertical size (in points) of the area that responds to dismissal drag gesture.
+  - For `Top` and `Bottom` popups.
+
 
 ### Local
 
@@ -120,6 +124,9 @@ struct BottomPopupExample: BottomPopup {
 - `enableDragGesture(_ value: Bool) -> Self`
     - Enables or disables the drag gesture for interacting with popups.
     - For `Top` and `Bottom` popups.
+- dragGestureAreaSize(_ value: CGFloat) -> Self
+  - Defines the vertical size (in points) of the area that responds to dismissal drag gesture.
+  - For `Top` and `Bottom` popups.
 
 
 ### See also
