@@ -121,3 +121,23 @@ class CustomPopupSceneDelegate: PopupSceneDelegate {
    }
 }
 ```
+
+
+## Key Window State Management
+_This guidance is only necessary when using the `PopupSceneDelegate` setup_
+
+<br> When a custom popup is presented, or when the user switches focus, the scene's primary `UIWindow` may lose its Key Window Status (i.e., it is instructed to `resignKey`).
+
+- **Trigger**: The system calls the `resignKey` method on the underlying `UIWindow`.
+- **Effect**: The deferred loss of key status causes bugs related to active input. The most common symptom is the failure of programmatic keyboard presentation (when trying to focus a text field), as the window is not recognized as the active input destination.
+
+To resolve this and ensure the window immediately reclaims its status, you can override exposed method in you delegate class that implements `PopupSceneDelegate` to manually control window key status.
+
+``` swift
+override func sceneStoppedBeingFirstResponder() {
+   makeSceneKey()
+}
+```
+
+<br> You must set this up on your own because app may use several `Scenes` that require custom management. 
+
